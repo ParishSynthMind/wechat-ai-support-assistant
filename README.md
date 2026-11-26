@@ -146,7 +146,7 @@ They cover: signatures and timestamps; AES safe mode round trips, padding, wrong
 ## Status
 
 - **Tested:** the whole flow over real HTTP with real Claude (and Gemini), against a fake WeChat built from WeChat's documentation, plus 129 automated tests.
-- **Not yet tested live:** a real WeChat test account. Planned next: the free test account, a temporary tunnel, messages from a real phone. This section will say what WeChat actually did.
+- **Not yet tested live:** a real WeChat test account. On hold until a WeChat account is available; the plan is the free test account, a temporary tunnel and messages from a real phone.
 - **Not built:** WeCom / WeChat Customer Service (微信客服), menus, template messages, images and voice replies, a web dashboard.
 
 ## Tech
